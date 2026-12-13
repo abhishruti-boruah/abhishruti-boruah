@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="192" viewBox="0 0 1000 192" role="img" aria-labelledby="title desc">
+  <title id="title">Cooperative hazard detection prototype</title>
+  <desc id="desc">A dashcam detects an observation, UDP exchanges the report, and the receiving vehicle decides whether to warn.</desc>
+  <rect width="1000" height="192" rx="16" fill="#12243a"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+    <text x="32" y="33" font-size="14" font-weight="600" letter-spacing="2" fill="#78e4d4">V2V DASHCAM LINK / SYSTEM AT A GLANCE</text>
+    <g stroke="#47617b" fill="#1b344b">
+      <rect x="32" y="52" width="278" height="108" rx="12"/>
+      <rect x="361" y="52" width="278" height="108" rx="12"/>
+      <rect x="690" y="52" width="278" height="108" rx="12"/>
+    </g>
+    <g fill="#78e4d4" font-size="14" font-weight="600" letter-spacing="1"><text x="53" y="81">01 / PERCEIVE</text><text x="382" y="81">02 / COMMUNICATE</text><text x="711" y="81">03 / REASON</text></g>
+    <g fill="#f4f7ff" font-size="20" font-weight="650"><text x="53" y="111">Dashcam sensing</text><text x="382" y="111">UDP exchange</text><text x="711" y="111">Context-aware alerts</text></g>
+    <g fill="#bacce0" font-size="15"><text x="53" y="137">Detect and track hazards</text><text x="382" y="137">Share hazard reports</text><text x="711" y="137">Ignore, monitor or warn</text></g>
+    <g fill="none" stroke="#78e4d4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M319 106h31m-7-7 7 7-7 7"/><path d="M648 106h31m-7-7 7 7-7 7"/></g>
+  </g>
+</svg>

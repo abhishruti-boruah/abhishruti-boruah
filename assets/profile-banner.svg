@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="318" viewBox="0 0 1200 318" role="img" aria-labelledby="title desc">
+  <title id="title">Abhishruti Boruah — Computer Science and Engineering</title>
+  <desc id="desc">Tezpur University, Class of 2027. AI, software engineering and intelligent systems.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101c35"/><stop offset="1" stop-color="#122a3c"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#78e4d4"/><stop offset="1" stop-color="#a6a6ff"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#90a7d0" stroke-opacity=".09"/></pattern>
+    <clipPath id="clip"><rect width="1200" height="318" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="318" fill="url(#bg)"/>
+    <rect width="1200" height="318" fill="url(#grid)"/>
+    <path d="M0 0H1200" stroke="url(#accent)" stroke-width="8"/>
+    <g font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
+      <text x="64" y="61" fill="#78e4d4" font-size="19" font-weight="600" letter-spacing="3">COMPUTER SCIENCE &amp; ENGINEERING</text>
+      <text x="62" y="132" fill="#f4f7ff" font-size="58" font-weight="750">Abhishruti Boruah</text>
+      <text x="64" y="177" fill="#cbd8ee" font-size="24" font-weight="500">Building intelligent systems, one project at a time.</text>
+      <rect x="64" y="208" width="568" height="43" rx="9" fill="#ffffff" fill-opacity=".07" stroke="#9fb9d6" stroke-opacity=".23"/>
+      <text x="82" y="236" fill="#e3eaf7" font-size="19">Tezpur University  /  B.Tech CSE  /  Class of 2027</text>
+      <text x="64" y="286" fill="#91b8c7" font-size="15" letter-spacing="1.2">AGENTIC AI   ·   MACHINE LEARNING   ·   ALGORITHMS</text>
+    </g>
+    <g transform="translate(990 159)">
+      <circle r="121" fill="#162d43" stroke="#7898b7" stroke-opacity=".35"/>
+      <circle r="98" fill="none" stroke="#76e4d4" stroke-opacity=".26" stroke-dasharray="3 9"/>
+      <circle r="70" fill="#10233b" stroke="url(#accent)" stroke-width="2.5"/>
+      <g fill="none" stroke="#8acfd3" stroke-width="1.8" stroke-opacity=".55">
+        <path d="M-70 0H-119M70 0H119M0 -70V-119M0 70V119"/>
+        <path d="M-49 -49L-84 -84M49 49L84 84M-49 49L-84 84M49 -49L84 -84"/>
+      </g>
+      <g fill="#78e4d4"><circle cx="-119" r="4"/><circle cx="119" r="4"/><circle cy="-119" r="4"/><circle cy="119" r="4"/></g>
+      <g fill="#a6a6ff"><circle cx="-84" cy="-84" r="4"/><circle cx="84" cy="84" r="4"/><circle cx="-84" cy="84" r="4"/><circle cx="84" cy="-84" r="4"/></g>
+      <text y="17" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="50" font-weight="750" fill="#f4f7ff" letter-spacing="1">AB</text>
+    </g>
+  </g>
+</svg>
